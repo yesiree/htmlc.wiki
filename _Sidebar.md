@@ -1,2 +1,2 @@
 Hello?
-[Home]
+[Home](Home)
